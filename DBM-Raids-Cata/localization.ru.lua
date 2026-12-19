@@ -225,8 +225,8 @@ L:SetWarningLocalization({
 
 L:SetTimerLocalization({
 	TimerEggWeakening	= "Снятие защиты с яиц",
-	TimerEggWeaken		= "Восст. Сумеречного панциря",
-	TimerOrbs			= "Восст. Сфер Тьмы"
+	TimerEggWeaken		= "Восст. сумеречного панциря",
+	TimerOrbs			= "Восст. сфер Тьмы"
 })
 
 L:SetOptionLocalization({
