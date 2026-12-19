@@ -21,7 +21,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerFirstSpecial	= "Таймер до первой спецспособности после $spell:105738<br/>Первая спецспособность случайная: $spell:105067 или $spell:104936"
+	TimerFirstSpecial	= "Таймер до первой спецспособности после $spell:105738<br/>Первая — случайная: $spell:105067 или $spell:104936"
 })
 
 -------------------------------
@@ -83,7 +83,7 @@ L = DBM:GetModLocalization(172)
 
 L:SetOptionLocalization({
 	SetIconOnSlime	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(82935),
-	InfoFrame		= "Инфофрейм здоровья (<10k здоровья)"
+	InfoFrame		= "Инфофрейм здоровья (<10k)"
 })
 
 L:SetMiscLocalization({
@@ -105,7 +105,7 @@ L:SetTimerLocalization({
 
 L:SetOptionLocalization({
 	WarnPhase			= "Предупреждение о смене фаз",
-	SetTextures			= "Автоматически отключать \"Проецирование текстур\" в тёмной фазе<br/>(включается обратно при выходе из фазы)"
+	SetTextures			= "Автоматически отключать \"Проецирование текстур\" в тёмной фазе<br/>(возврат после фазы)"
 })
 
 L:SetMiscLocalization({
@@ -129,9 +129,9 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	warnShadowblazeSoon	= "Предупреждение за 5 сек. до $spell:81031<br/>(отсчёт начнется только после первой синхронизации таймера с эмоцией босса — для точности)",
+	warnShadowblazeSoon	= "Предупреждение о $spell:81031 за 5 сек.<br/>(точный отсчёт — после первой синхронизации по эмоции босса)",
 	timerNefLanding		= "Таймер до приземления Нефариана",
-	SetWater			= "Автоматически отключать «Брызги воды» (включается обратно при выходе из боя)"
+	SetWater			= "Автоматически отключать «Брызги воды» (возврат после боя)"
 })
 
 L:SetMiscLocalization({
@@ -139,7 +139,7 @@ L:SetMiscLocalization({
 	YellPhase2			= "Дерзкие смертные! Неуважение к чужой собственности нужно пресекать самым жестоким образом!",
 	YellPhase3			= "Я пытался следовать законам гостеприимства, но вы всё никак не умрете! Придется отбросить условности и просто... УБИТЬ ВАС ВСЕХ!",
 	YellShadowBlaze		= "И плоть превратится в прах!",
-	ShadowBlazeExact	= "Вспышка пламени тени через %d"
+	ShadowBlazeExact	= "Вспышка пламени тени через %d сек."
 })
 
 -------------------------------
@@ -189,9 +189,9 @@ L:SetTimerLocalization({
 
 L:SetOptionLocalization({
 	specWarnBossLow			= "Спецпредупреждение о снижении здоровья боссов (30%)",
-	SpecWarnGrounded		= "Спецпредупреждение об отсутствии ауры $spell:83581<br/>(~10 сек. до применения)",
-	SpecWarnSearingWinds	= "Спецпредупреждение об отсутствии ауры $spell:83500<br/>(~10 сек. до применения)",
-	timerTransition			= "Таймер до смены фазы",
+	SpecWarnGrounded		= "Спецпредупреждение об отсутствии ауры $spell:83581<br/>(~10 сек. до каста)",
+	SpecWarnSearingWinds	= "Спецпредупреждение об отсутствии ауры $spell:83500<br/>(~10 сек. до каста)",
+	timerTransition			= "Таймер смены фазы",
 	yellScrewed				= "Кричать, когда на Вас одновременно $spell:83099 и $spell:92307"
 })
 
@@ -216,10 +216,10 @@ L= DBM:GetModLocalization(167)
 L= DBM:GetModLocalization(168)
 
 L:SetWarningLocalization({
-	WarnOrbSoon			= "Сферы через %d сек!",
+	WarnOrbSoon			= "Сферы через %d сек.!",
 	SpecWarnOrbs		= "Скоро сферы!",
-	warnWrackJump		= "%s прыгнуло на >%s<",
-	warnAggro			= "Аггро на >%s< (возможная цель сфер)",
+	warnWrackJump		= "%s перешло на >%s<",
+	warnAggro			= "Аггро сфер на >%s<"",
 	SpecWarnAggroOnYou	= "Аггро на ВАС! Берегитесь сфер!"
 })
 
@@ -230,22 +230,22 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	WarnOrbSoon			= "Предупреждение о появлении сфер (за 5 сек., каждую 1 сек.)<br/>Может быть неточным и спамить",
-	warnWrackJump		= "Цели, на кого прыгает $spell:92955",
-	warnAggro			= "Игроки с аггро от сфер (возможные цели сфер)",
-	SpecWarnAggroOnYou	= "Спецпредупреждение об аггро при появлении сфер (Вы можете стать целью сфер)",
+	WarnOrbSoon			= "Предупреждение о сферах (за 5 сек., каждую сек.)<br/>(может быть неточным и спамить)",
+	warnWrackJump		= "Предупреждение о целях, на которые прыгает $spell:92955",
+	warnAggro			= "Предупреждение об игроках с аггро сфер (возможные цели)",
+	SpecWarnAggroOnYou	= "Спецпредупреждение, если аггро сфер на Вас",
 	SpecWarnOrbs		= "Спецпредупреждение о появлении сфер (может быть неточным)",
 	TimerEggWeakening	= "Таймер снятия $spell:87654",
 	TimerEggWeaken		= "Таймер восстановления $spell:87654",
 	TimerOrbs			= "Таймер до следующих сфер (может быть неточным)",
-	SetIconOnOrbs		= "Ставить метки на игроков с аггро от сфер (возможные цели сфер)",
-	InfoFrame			= "Список игроков с аггро"
+	SetIconOnOrbs		= "Метки на игроков с аггро сфер (возможные цели)",
+	InfoFrame			= "Инфофрейм игроков с аггро"
 })
 
 L:SetMiscLocalization({
 	YellDragon			= "Ешьте, дети мои! Пусть их мясо насытит вас!",
 	YellEgg				= "Ты так в этом уверен? Глупец!",
-	HasAggro			= "Имеют агро"
+	HasAggro			= "Есть аггро"
 })
 
 -------------------------------------
@@ -264,22 +264,22 @@ L = DBM:GetModLocalization(154)
 
 L:SetWarningLocalization({
 	warnSpecial			= "Ураган/Зефир/Ледяной дождь!",
-	specWarnSpecial		= "Особая способность!",
-	warnSpecialSoon		= "Особые способности через 10 сек!"
+	specWarnSpecial		= "Спецспособность!",
+	warnSpecialSoon		= "Спецспособности через 10 сек.!"
 })
 
 L:SetTimerLocalization({
-	timerSpecial		= "Перезарядка спецспособности",
-	timerSpecialActive	= "Активация спецспособности"
+	timerSpecial		= "Восст. спецспособности",
+	timerSpecialActive	= "Спецспособность активна"
 })
 
 L:SetOptionLocalization({
 	warnSpecial			= "Предупреждение о $spell:84638, $spell:84643 и $spell:84644",
 	specWarnSpecial		= "Спецпредупреждение об активации спецспособностей",
-	timerSpecial		= "Таймер до восстановления спецспособностей",
+	timerSpecial		= "Таймер восстановления спецспособностей",
 	timerSpecialActive	= "Таймер действия спецспособностей",
-	warnSpecialSoon		= "Предупреждение за 10 сек. до особых способностей",
-	OnlyWarnforMyTarget	= "Таймеры/предупреждения только для текущей цели и фокуса (скрывает все остальное, ВКЛЮЧАЯ ПУЛЛ)"
+	warnSpecialSoon		= "Предупреждение о спецспособностях за 10 сек.",
+	OnlyWarnforMyTarget	= "Таймеры/предупреждения только для цели и фокуса (скрывает остальное, ВКЛЮЧАЯ ПУЛЛ)"
 })
 
 L:SetMiscLocalization({
@@ -333,9 +333,9 @@ L:SetTimerLocalization({
 L:SetOptionLocalization({
 	WarnPhase			= "Предупреждение о смене фаз",
 	WarnNewInitiate		= "Предупреждение о новом друиде-огнеястребе",
-	timerNextInitiate	= "Таймер до нового друида-огнеястреба",
-	TimerPhaseChange	= "Таймер до следующей фазы",
-	TimerHatchEggs		= "Таймер до вылупления яиц"
+	timerNextInitiate	= "Таймер нового друида-огнеястреба",
+	TimerPhaseChange	= "Таймер следующей фазы",
+	TimerHatchEggs		= "Таймер вылупления яиц"
 })
 
 L:SetMiscLocalization({
@@ -364,15 +364,15 @@ L:SetWarningLocalization({
 L:SetTimerLocalization({
 	timerStrike			= "След. %s",
 	TimerBladeActive	= "%s",
-	TimerBladeNext		= "Следующее лезвие"
+	TimerBladeNext		= "След. лезвие"
 })
 
 L:SetOptionLocalization({
 	ResetShardsinThrees	= "Сбрасывать счётчик $spell:99259 группами по 3 (25 чел.) и 2 (10 чел.)",
 	warnStrike			= "Предупреждение о $spell:387176 и $spell:143962",
-	timerStrike			= "Таймер до следующих $spell:387176 и $spell:143962",
+	timerStrike			= "Таймер следующих $spell:387176 и $spell:143962",
 	TimerBladeActive	= "Таймер действия активного лезвия",
-	TimerBladeNext		= "Таймер до следующих $spell:387176 и $spell:99350"
+	TimerBladeNext		= "Таймер следующих $spell:387176 и $spell:99350"
 })
 
 --------------------------------
@@ -385,7 +385,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	timerNextSpecial		= "Таймер до следующей спецспособности"
+	timerNextSpecial		= "Таймер следующей спецспособности"
 })
 
 --------------
@@ -408,15 +408,15 @@ L:SetTimerLocalization({
 L:SetOptionLocalization({
 	warnRageRagnarosSoon		= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.prewarn:format(101109),
 	warnSplittingBlow			= "Предупреждение о $spell:98951",
-	warnEngulfingFlame			= "Предупреждение о $spell:99171 (обычный режим)",
-	WarnEngulfingFlameHeroic	= "Предупреждение о появлении $spell:99171 (героический режим)",
+	warnEngulfingFlame			= "Предупреждение о $spell:99171 (обыч. режим)",
+	WarnEngulfingFlameHeroic	= "Предупреждение о появлении $spell:99171 (гер. режим)",
 	warnSeedsLand				= "Предупреждение/таймер до приземления $spell:98520, а не до их появления в воздухе",
 	warnEmpoweredSulf			= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.cast:format(100604),
 	timerRageRagnaros			= DBM_CORE_L.AUTO_TIMER_OPTIONS.cast:format(101109),
 	TimerPhaseSons				= "Таймер до окончания \"фазы Сыновей пламени\"",
 	InfoHealthFrame				= "Инфофрейм для игроков с низким здоровьем (<100k)",
-	MeteorFrame					= "Инфофрейм для целей $spell:99849",
-	AggroFrame					= "Инфофрейм для игроков без аггро от $journal:2647"
+	MeteorFrame					= "Инфофрейм целей $spell:99849",
+	AggroFrame					= "Инфофрейм игроков без аггро от $journal:2647"
 })
 
 L:SetMiscLocalization({
@@ -458,7 +458,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	timerStaffTransition	= "Таймер до окончания переходной фазы"
+	timerStaffTransition	= "Таймер окончания переходной фазы"
 })
 
 L:SetMiscLocalization({
@@ -490,8 +490,8 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	KohcromWarning	= "Предупреждения о повторяемых способностях $journal:4262",
-	KohcromCD		= "Таймер до следующего повтора способности $journal:4262"
+	KohcromWarning	= "Предупреждение о повторяемых способностях $journal:4262",
+	KohcromCD		= "Таймер следующего повтора способности $journal:4262"
 })
 
 L:SetMiscLocalization({
@@ -503,7 +503,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(324)
 
 L:SetOptionLocalization({
-	ShadowYell			= "Кричать, когда на Вас $spell:103434<br/>(героич. режим)",
+	ShadowYell			= "Кричать, когда на Вас $spell:103434<br/>(гер. режим)",
 })
 
 L:SetMiscLocalization({
@@ -526,8 +526,8 @@ L:SetTimerLocalization({
 
 L:SetOptionLocalization({
 	warnOozesHit		= "Предупреждение о каплях, достигших босса",
-	timerOozesActive	= "Таймер до момента, когда капли можно атаковать",
-	timerOozesReach		= "Таймер до момента, когда капли дойдут до Йор'саджа"
+	timerOozesActive	= "Таймер, когда капли можно атаковать",
+	timerOozesReach		= "Таймер, когда капли дойдут до босса"
 })
 
 L:SetMiscLocalization({
@@ -554,13 +554,13 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	WarnPillars				= "Объявлять, сколько осталось $journal:3919 или $journal:4069",
-	TimerSpecial			= "Таймер до первой спецспособности",
+	WarnPillars				= "Предупреждение: сколько осталось $journal:3919 или $journal:4069",
+	TimerSpecial			= "Таймер первой спецспособности",
 	warnFrostTombCast		= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.cast:format(104448),
 	SetIconOnFrostTomb		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(104451),
 	SetIconOnFrostflake		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(109325),
 	SpecialCount			= "Звуковой отсчёт для $spell:105256 или $spell:105465",
-	SetBubbles				= "Автоскрытие облачков чата во время $spell:104451 (возвращает их после боя)"
+	SetBubbles				= "Автоскрытие облачков чата при $spell:104451 (возврат после боя)"
 })
 
 L:SetMiscLocalization({
@@ -581,12 +581,12 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerCombatStart	= "Таймер до приземления Ультраксиона",
-	ResetHoTCounter		= "Сброс счетчика \"Время сумерек\"",--$spell doesn't work in this function apparently so use typed spellname for now.
+	TimerCombatStart	= "Таймер приземления Ультраксиона",
+	ResetHoTCounter		= "Сброс счётчика \"Время сумерек\"",--$spell doesn't work in this function apparently so use typed spellname for now.
 	Never				= "Никогда",
 	ResetDynamic		= "Сброс на 3/2 (гер./обыч.)",
 	Reset3Always		= "Всегда сбрасывать на 3",
-	SpecWarnHoTN		= "Спецпредупреждение за 5 сек. до \"Время сумерек\". При сбросе \"Никогда\" используется правило на 3",
+	SpecWarnHoTN		= "Спецпредупреждение за 5 сек. до \"Время сумерек\" (при сбросе  \"Никогда\" — правило на 3)",
 	One					= "1 (т.е. 1, 4, 7)",
 	Two					= "2 (т.е. 2, 5)",
 	Three				= "3 (т.е. 3, 6)"
@@ -610,7 +610,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerAdd			= "Таймер до следующих Элитных сумеречных бойцов",
+	TimerAdd			= "Таймер следующих Элитных сумеречных бойцов",
 	SpecWarnElites		= "Спецпредупреждение о новых Элитных сумеречных бойцах",
 	SetTextures			= "Автоматически отключать \"Проецирование текстур\" на 1-й фазе<br/>(включается на 2-й фазе)"
 })
@@ -636,7 +636,7 @@ L:SetOptionLocalization({
 	SpecWarnTendril			= "Спецпредупреждение, если на Вас нет дебаффа $spell:105563",
 	InfoFrame				= "Инфофрейм для игроков без $spell:105563",
 	SetIconOnGrip			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(105490),
-	ShowShieldInfo			= "Полосы здоровья для исцеления $spell:105479 (игнорирует настройку фрейма здоровья босса)"
+	ShowShieldInfo			= "Полосы здоровья для исцеления $spell:105479 (игнорирует настройку фрейма босса)"
 })
 
 L:SetMiscLocalization({
@@ -680,7 +680,7 @@ L:SetTimerLocalization({
 
 L:SetOptionLocalization({
 	DrakesLeft			= "Предупреждение об оставшихся Сумеречных агрессоров",
-	TimerDrakes			= "Таймер до применения $spell:109904 Сумеречными агрессорами"
+	TimerDrakes			= "Таймер применения $spell:109904 Сумеречными агрессорами"
 })
 
 L:SetMiscLocalization({
