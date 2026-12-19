@@ -100,7 +100,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	TimerPhase			= "След. Фаза"
+	TimerPhase			= "След. фаза"
 })
 
 L:SetOptionLocalization({
@@ -606,7 +606,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	TimerAdd			= "След. Адды"
+	TimerAdd			= "След. адды"
 })
 
 L:SetOptionLocalization({
