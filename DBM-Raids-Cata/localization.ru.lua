@@ -96,7 +96,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(173)
 
 L:SetWarningLocalization({
-	WarnPhase			= "%s фаза"
+	WarnPhase			= "Фаза %s"
 })
 
 L:SetTimerLocalization({
