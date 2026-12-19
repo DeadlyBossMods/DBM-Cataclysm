@@ -219,7 +219,7 @@ L:SetWarningLocalization({
 	WarnOrbSoon			= "Сферы через %d сек.!",
 	SpecWarnOrbs		= "Скоро сферы!",
 	warnWrackJump		= "%s перешло на >%s<",
-	warnAggro			= "Аггро сфер на >%s<"",
+	warnAggro			= "Аггро сфер на >%s<",
 	SpecWarnAggroOnYou	= "Аггро на ВАС! Берегитесь сфер!"
 })
 
