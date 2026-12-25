@@ -1,6 +1,6 @@
 ## AllowLoadGameType: cata, mists, standard
 ## Interface: 40402, 50504, 120105, 120107
-## Version: r264
+## Version: @project-version@
 ## Category: DBM
 
 ## Title:|cffffe00a<|r|cffff7d0aDBM Mod|r|cffffe00a>|r |cff10ff10World Bosses (Cata)|r
