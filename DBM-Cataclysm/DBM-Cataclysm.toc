@@ -1,5 +1,5 @@
 ## AllowLoadGameType: cata, mists, standard
-## Interface: 40402, 50504, 120105, 120107
+## Interface: 40402, 50504, 120107, 120200
 ## Version: @project-version@
 ## Category: DBM
 
@@ -30,13 +30,13 @@
 ## X-Wago-ID: RBKpErGE
 
 localization.en.lua
-localization.de.lua
-localization.es.lua
-localization.kr.lua
-localization.ru.lua
-localization.tw.lua
-localization.cn.lua
-localization.br.lua
+localization.de.lua [AllowLoadTextLocale deDE]
+localization.es.lua [AllowLoadTextLocale esES, esMX]
+localization.kr.lua [AllowLoadTextLocale koKR]
+localization.ru.lua [AllowLoadTextLocale ruRU]
+localization.tw.lua [AllowLoadTextLocale zhTW]
+localization.cn.lua [AllowLoadTextLocale zhCN]
+localization.br.lua [AllowLoadTextLocale ptBR]
 
 Akmahat.lua
 Garr.lua

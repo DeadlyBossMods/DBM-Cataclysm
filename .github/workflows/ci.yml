@@ -13,7 +13,7 @@ on:
 jobs:
   test:
     name: Testing
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout repository
@@ -22,13 +22,11 @@ jobs:
           path: ./workspace
 
       - name: Install and run Luacheck
-        uses: nebularg/actions-luacheck@v1
+        uses: BigWigsMods/luacheck@main
         with:
           args: "--no-color -q"
-          path: ${{ github.workspace }}/workspace
-
-      - name: Run DBM Checks
-        uses: DeadlyBossMods/DBM-Actions@master
+          config: https://raw.githubusercontent.com/DeadlyBossMods/DBM-Cataclysm/refs/heads/master/.luacheckrc
+          path: ./workspace
 
       - name: LuaLS check
         uses: DeadlyBossMods/LuaLS-config@main
@@ -44,7 +42,7 @@ jobs:
 
   deploy:
     name: Deployment
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: ${{ github.event_name != 'pull_request' }}
     needs:
       - test
