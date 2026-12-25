@@ -719,7 +719,7 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	firstRP				= "赞美泰坦，他们回来了！",
+	firstRP				= "赞美泰坦，他们回来了！",--zhCN unconfirmed
 	EoEEvent			= "这没有用，巨龙之魂的力量太强大了。",
 	UltraxionTrash		= "重逢真令我高兴，阿莱克斯塔萨。分开之后，我可是一直很忙。",
 	UltraxionTrashEnded = "这些龙崽子，这些实验，只为一个崇高的目标。你很快就会看到我最伟大的研究成果。"
